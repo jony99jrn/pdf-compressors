@@ -40,4 +40,4 @@ Settings (`MAX_SIZE`, `STEPS`, `PRESETS`, `SAFETY`) are at the top of `js/app.js
 - Password-protected or damaged PDFs cannot be compressed.
 - Very strict limits on long documents may not be reachable.
 
-Made by Jony Roy as part of [Tools By JRN](https://toolsbyjrn.vercel.app).
+A part of [Tools By JRN](https://toolsbyjrn.vercel.app).

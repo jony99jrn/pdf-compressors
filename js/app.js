@@ -9,18 +9,19 @@ const MAX_SIZE = 50 * 1024 * 1024; // 50 MB upload limit
 
 // Quality ladder, best to smallest. dpi = render resolution, quality = JPEG quality.
 const STEPS = [
-  { dpi: 150, quality: 0.80 },
-  { dpi: 130, quality: 0.70 },
-  { dpi: 110, quality: 0.60 },
-  { dpi: 96,  quality: 0.55 },
-  { dpi: 85,  quality: 0.50 },
-  { dpi: 72,  quality: 0.45 },
-  { dpi: 60,  quality: 0.40 },
-  { dpi: 50,  quality: 0.35 },
-  { dpi: 40,  quality: 0.30 }
+  { dpi: 220, quality: 0.90 },
+  { dpi: 200, quality: 0.85 },
+  { dpi: 180, quality: 0.80 },
+  { dpi: 160, quality: 0.75 },
+  { dpi: 140, quality: 0.70 },
+  { dpi: 120, quality: 0.62 },
+  { dpi: 100, quality: 0.55 },
+  { dpi: 85,  quality: 0.48 },
+  { dpi: 70,  quality: 0.42 },
+  { dpi: 55,  quality: 0.35 }
 ];
 // Which ladder step each preset button uses
-const PRESETS = { low: 0, med: 2, high: 5 };
+const PRESETS = { low: 1, med: 3, high: 5 };
 const SAFETY = 0.92; // aim a little under the target so the real result fits
 
 const $ = id => document.getElementById(id);

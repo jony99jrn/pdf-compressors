@@ -1,0 +1,16 @@
+{
+  "name": "PDF Compressor | Tools By JRN",
+  "short_name": "PDF Compressor",
+  "description": "Compress PDF files in your browser. Nothing is uploaded.",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/",
+  "scope": "/",
+  "theme_color": "#FA8112",
+  "background_color": "#FAF3E1",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
